@@ -4,7 +4,7 @@ Dashboard interaktif berbasis **Microsoft Power BI** untuk menganalisis tingkat 
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](images/hr_analytics_dashboard.png)
+![HR Analytics Dashboard](images/hr_analytics.png)
 
 ## Key Metrics Overview
 
@@ -30,3 +30,6 @@ Dashboard interaktif berbasis **Microsoft Power BI** untuk menganalisis tingkat 
 
 * **Visualization Tool:** Microsoft Power BI Desktop
 * **Dataset:** Dataset HR Analytics (`.csv`) yang memuat atribut karyawan seperti `EmpID`, `Age`, `AgeGroup`, `Department`, `JobRole`, `SalarySlab`, `JobSatisfaction`, `Gender`, `TotalExperienceYears`, dan status `Attrition`.
+
+
+_Siti Fadilah Nurkhotimah_
